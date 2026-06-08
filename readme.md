@@ -123,6 +123,7 @@
 - [SpruceID](https://www.spruceid.com/)
 - [Sybil](https://sybil.org/)
 - [Violet](https://violet.co/)
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) — On-chain trust scoring and signed identity receipts for autonomous AI agent wallets on Solana. Verify agent identity before DAO governance actions, voting delegation, and proposal submission. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 ## Access Management
 
